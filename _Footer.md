@@ -1,0 +1,1 @@
+![https://www.google.com/url?sa=i&url=https%3A%2F%2Frockcontent.com%2Fes%2Fblog%2Finterfaz-de-usuario%2F&psig=AOvVaw3nPG2ucstFC5WI9rKAfWLm&ust=1698253559208000&source=images&cd=vfe&opi=89978449&ved=0CBEQjRxqFwoTCODb59KVj4IDFQAAAAAdAAAAABAJ](https://i.workana.com/wp-content/uploads/2020/03/GUI-WORKANA-GLOSARIO-850x400.jpg)
